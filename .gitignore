@@ -1,0 +1,32 @@
+# Secrets (keep local only)
+.env
+.env.*
+auth.json
+**/auth.json
+
+# Pi runtime state (created when this repo is used as ~/.pi/agent)
+.pi/
+git/
+sessions/
+mcp-cache.json
+mcp-npx-cache.json
+pi-crash.log
+run-history.jsonl
+session-manager-config.toml
+
+# Dependencies and virtual environments
+node_modules/
+**/node_modules/
+.venv/
+**/.venv/
+
+# Python junk
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+tmp/
+*.log
